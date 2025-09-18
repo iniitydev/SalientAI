@@ -1,0 +1,2 @@
+# SalientAI
+AI WordPress plugin
